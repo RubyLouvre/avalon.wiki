@@ -9,7 +9,7 @@
 
 日期选择插件使用注意点：
 在input 上写 ms-widget="datepicker" style="position: relative;"
-注意要在页面之初引用<script src="~/Scripts/avalon.require.text.js"></script>
+注意要在页面之初引用
+`<script src="~/Scripts/avalon.require.text.js"></script>`
 
 ***
-
