@@ -13,3 +13,7 @@
 `<script src="~/Scripts/avalon.require.text.js"></script>`
 
 ***
+
+select的事件如果用`ms-change="xxx"`，它要失去焦点才会触发。可改为`ms-mouseleave="xxx"`，不过，总觉得这个`mouseleave`有些违合感。具体例子请见：[使用avalon 实现一个订座系统](http://www.cnblogs.com/rubylouvre/p/3329633.html)(注，这个例子里用的是ms-change，是不能良好工作的。)
+
+***
