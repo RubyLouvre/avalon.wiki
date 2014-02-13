@@ -23,3 +23,20 @@
 `ms-click=callback(el)`
 
 ***
+
+5.如何清空vm中的定义好的数组？
+例如：
+`var model = avalon.define('xxx', function(vm){
+  vm.arr = [1,2,3,4]
+})`
+
+要清空arr有三种方式：
+(1)`model.arr=[]`
+(2)`model.arr.clear()`
+(3)`model.arr.removeAll()`
+
+不要使用`model.arr.length=0`的方式；用`splice`也可以，但麻烦。
+
+***
+
+
