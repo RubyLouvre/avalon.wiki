@@ -1,1 +1,1 @@
-Welcome to the avalon wiki!
+Welcome to the avalon wiki!!
